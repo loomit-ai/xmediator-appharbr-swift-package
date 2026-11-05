@@ -18,7 +18,7 @@ To integrate `XMediatorAppHarbr` into your Xcode project using Swift Package Man
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/x3mads/xmediator-appharbr-swift-package", exact: "1.38.200")
+    .package(url: "https://github.com/x3mads/xmediator-appharbr-swift-package", exact: "1.38.300")
 ]
 ```
 
