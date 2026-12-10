@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "XMediatorAppHarbr", targets: ["XMediatorAppHarbrTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/GeoEdgeSDK/AppHarbrSDK.git", exact: "1.38.3"),
+        .package(url: "https://github.com/GeoEdgeSDK/AppHarbrSDK.git", exact: "1.39.0"),
         .package(url: "https://github.com/x3mads/xmediator-swift-package.git", .upToNextMajor(from: "1.163.0")),
     ],
     targets: [
@@ -24,8 +24,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "XMediatorAppHarbr",
-            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediatorAppHarbr/XMediatorAppHarbr-1.38.3.0.zip",
-            checksum: "79178767732c3ca06c3641745d7b3af9ce401fff185a5cc9a2a03c3de305046d"
+            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediatorAppHarbr/XMediatorAppHarbr-1.39.0.0.zip",
+            checksum: "86c728b1ecd14c6a4abf36183da94ff868205f31c14ece037e13942c294f4435"
         ),
     ]
 )
